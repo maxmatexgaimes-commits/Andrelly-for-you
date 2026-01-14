@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Nosso Livro 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="musica" src="musica.mp3" loop></audio>
+
+<!-- FLORES -->
+<div class="flores"></div>
+
+<!-- CARTINHA -->
+<div id="capa" class="capa">
+  <h1>💌 Uma cartinha pra você</h1>
+  <p>Clique para abrir nosso livro</p>
+  <button onclick="abrirLivro()">Abrir</button>
+</div>
+
+<!-- LIVRO -->
+<div id="livro" class="livro hidden">
+
+  <div id="contador" class="contador"></div>
+
+  <!-- 16 PÁGINAS -->
+  <div class="pagina ativa"><img src="fotos/foto1.jpg"><p>Aqui começou a nossa história 💕</p></div>
+  <div class="pagina"><img src="fotos/foto2.jpg"><p>Seu sorriso virou meu lar 🌸</p></div>
+  <div class="pagina"><img src="fotos/foto3.jpg"><p>Cada detalhe seu me encanta ✨</p></div>
+  <div class="pagina"><img src="fotos/foto4.jpg"><p>Com você tudo faz sentido 💖</p></div>
+  <div class="pagina"><img src="fotos/foto5.jpg"><p>Momentos simples, amor gigante 💌</p></div>
+  <div class="pagina"><img src="fotos/foto6.jpg"><p>Você é meu pensamento favorito 💭</p></div>
+  <div class="pagina"><img src="fotos/foto7.jpg"><p>Te amar é fácil 🌷</p></div>
+  <div class="pagina"><img src="fotos/foto8.jpg"><p>Cada foto guarda um pedacinho nosso 📸</p></div>
+  <div class="pagina"><img src="fotos/foto9.jpg"><p>Você faz meu coração sorrir 💞</p></div>
+  <div class="pagina"><img src="fotos/foto10.jpg"><p>Obrigada por existir 🌹</p></div>
+  <div class="pagina"><img src="fotos/foto11.jpg"><p>Meu lugar é ao seu lado 🫶</p></div>
+  <div class="pagina"><img src="fotos/foto12.jpg"><p>Seu abraço é meu refúgio 🤍</p></div>
+  <div class="pagina"><img src="fotos/foto13.jpg"><p>Você é meu melhor capítulo 📖</p></div>
+  <div class="pagina"><img src="fotos/foto14.jpg"><p>Nosso amor é minha certeza 💍</p></div>
+  <div class="pagina"><img src="fotos/foto15.jpg"><p>Quero você em todos os amanhãs 🌅</p></div>
+  <div class="pagina"><img src="fotos/foto16.jpg"><p>Isso é só o começo 💕</p></div>
+
+  <!-- FINAL SURPRESA -->
+  <div class="pagina final">
+    <h2>💖 Final especial</h2>
+    <p>
+      Se eu tivesse que te escolher de novo,<br>
+      escolheria você todas as vezes.<br><br>
+      Eu te amo infinitamente 💌
+    </p>
+  </div>
+
+  <div class="controles">
+    <button onclick="voltar()">⬅</button>
+    <button onclick="avancar()">➡</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
